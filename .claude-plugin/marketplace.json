@@ -1,0 +1,23 @@
+{
+  "name": "manyinbox",
+  "owner": {
+    "name": "Gon\u00e7alo Henriques",
+    "url": "https://getmanyinbox.com"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "Email for indie hackers: send + receive + one inbox for all your projects, replies locked to the right brand.",
+      "name": "manyinbox",
+      "source": "./plugins/manyinbox",
+      "tags": [
+        "email",
+        "inbox",
+        "transactional-email",
+        "support"
+      ],
+      "version": "1.0.0"
+    }
+  ],
+  "description": "ManyInbox plugins: email for indie hackers \u2014 send, receive, one inbox for all your projects."
+}
