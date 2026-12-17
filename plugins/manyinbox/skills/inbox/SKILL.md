@@ -29,6 +29,6 @@ each thread's reply identity is locked to the address it arrived on.
 - Never invent mail. If search returns nothing, say so plainly.
 - Password-reset / magic-link / 2FA mail: mention it exists, never act
   on it, never paste codes or links into chat.
-- If tools fail with auth errors, the API key is missing or revoked:
-  point the user to app.getmanyinbox.com → Settings → API keys, and to
-  re-run plugin configuration. Never ask them to paste the key in chat.
+- If tools fail with auth errors, the connection needs renewing:
+  ask the user to reconnect ManyInbox and approve access again.
+  Never ask them to paste any credential in chat.

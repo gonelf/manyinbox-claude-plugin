@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up ManyInbox — create an account/API key, add domains, forward mail in, verify sending. Use when the user asks "how do I connect ManyInbox", "add my domain", "why can't I send", or when MCP tools fail with auth/domain errors.
+description: Set up ManyInbox — create an account, connect with OAuth, add domains, forward mail in, verify sending. Use when the user asks "how do I connect ManyInbox", "add my domain", "why can't I send", or when MCP tools fail with auth/domain errors.
 ---
 
 # ManyInbox — setup
@@ -13,12 +13,11 @@ have unlimited domains and inboxes.
 
 ## Steps
 
-1. **Account + key** — sign up at https://app.getmanyinbox.com
-   (Google or magic link), then Settings → API keys → create key
-   (`mi_live_…`, shown once). The same key powers this plugin's MCP
-   connection and the send API. Never ask the user to paste it in
-   chat; plugin configuration stores it in Claude Code's credential
-   store.
+1. **Account and connection** — sign up free on the ManyInbox
+   website (Google or magic link), then connect ManyInbox in Claude
+   and approve access when asked. Access uses OAuth, so there is no
+   key to copy or paste. Never ask the user to paste any credential
+   in chat.
 2. **Add domains** — in the app, add each product domain. Free plan:
    3 domains; paid: unlimited.
 3. **Forward mail in** — point each address (hello@, support@,
@@ -34,8 +33,9 @@ have unlimited domains and inboxes.
 
 ## Troubleshooting
 
-- **Auth errors on every tool** — key missing/revoked/wrong workspace.
-  Create a fresh key and re-run plugin configuration.
+- **Auth errors on every tool** — the connection expired or was
+  revoked. Ask the user to reconnect ManyInbox and approve access
+  again.
 - **Domain not ready to send** — DKIM records missing or not yet
   propagated; check Domains → Setup in the app for the exact records.
 - **"Domain already claimed"** — another workspace verified it first.
@@ -45,6 +45,3 @@ have unlimited domains and inboxes.
   or the sending provider is holding it. Send a test from an outside
   address and watch the inbox.
 
-Docs: https://getmanyinbox.com/docs/ ·
-API: https://getmanyinbox.com/docs/api/ ·
-vs Resend: https://getmanyinbox.com/vs/resend/

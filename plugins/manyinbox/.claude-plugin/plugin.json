@@ -1,1 +1,13 @@
-{"author":{"name":"Gonçalo Henriques","url":"https://getmanyinbox.com"},"description":"Email for indie hackers: send app email, receive every project's mail in one inbox, reply locked to the right brand. Stop paying per domain and per inbox — pay for the emails you use.","displayName":"ManyInbox","documentationUrl":"https://getmanyinbox.com/docs/","homepage":"https://getmanyinbox.com/docs/","keywords":["email","inbox","transactional-email","resend-alternative","support","indie-hackers"],"license":"MIT","name":"manyinbox","privacyPolicyUrl":"https://getmanyinbox.com/privacy/","repository":"https://github.com/gonelf/manyinbox-claude-plugin","supportUrl":"https://getmanyinbox.com","userConfig":{"api_key":{"description":"Create one at app.getmanyinbox.com → Settings → API keys. Starts with mi_live_. Stored in Claude Code's credential store, never in settings.json.","required":true,"sensitive":true,"title":"ManyInbox API key","type":"string"}},"version":"1.0.0"}
+{
+  "name": "manyinbox",
+  "displayName": "ManyInbox",
+  "version": "1.0.1",
+  "description": "Email for indie hackers: send app email, receive every project's mail in one inbox, reply locked to the right brand. Stop paying per domain and per inbox — pay for the emails you use.",
+  "author": {
+    "name": "Gonçalo Henriques"
+  },
+  "homepage": "https://getmanyinbox.com",
+  "documentationUrl": "https://getmanyinbox.com/docs/",
+  "privacyPolicyUrl": "https://getmanyinbox.com/privacy/",
+  "supportUrl": "https://getmanyinbox.com"
+}

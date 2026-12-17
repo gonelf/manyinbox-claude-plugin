@@ -1,1 +1,8 @@
-{"mcpServers":{"manyinbox":{"headers":{"Authorization":"Bearer ${user_config.api_key}"},"type":"http","url":"https://app.getmanyinbox.com/api/mcp"}}}
+{
+  "mcpServers": {
+    "manyinbox": {
+      "type": "http",
+      "url": "https://app.getmanyinbox.com/api/mcp"
+    }
+  }
+}

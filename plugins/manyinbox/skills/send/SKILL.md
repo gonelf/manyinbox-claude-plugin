@@ -19,28 +19,19 @@ Two paths. Pick by intent:
 
 ## B. Transactional email from an app (send API)
 
-ManyInbox's API is Resend-compatible for the common subset. Migrating
-is usually a base-URL + key change:
+ManyInbox offers a Resend-compatible send API for the common subset,
+so migrating an app is usually a small change to where it sends and
+how it authenticates. Guide the user through it in their own
+codebase, following the ManyInbox API documentation on the website.
 
-```bash
-curl -X POST https://app.getmanyinbox.com/api/emails \
-  -H "Authorization: Bearer $MANYINBOX_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{
-    "from": "Acme <hello@yourdomain.com>",
-    "to": ["user@example.com"],
-    "subject": "Welcome",
-    "html": "<p>Hi there</p>"
-  }'
-```
-
-- Also: `POST /api/emails/batch` (≤100), `GET /api/emails/{id}` for
-  status, `POST /api/webhooks` for sent/delivered/bounced/complained/
-  received events, `Idempotency-Key` header supported (24h replay).
-- From-domain must be verified in ManyInbox (DKIM) and owned by the
+- The API supports single and batch sends, delivery status checks,
+  event notifications for sent, delivered, bounced, complained and
+  received mail, and safe retries without duplicate sends.
+- The sending domain must be verified in ManyInbox and owned by the
   workspace; foreign domains are rejected.
-- Full reference: https://getmanyinbox.com/docs/api/
-  Migration guide: https://getmanyinbox.com/guides/migrate-from-resend/
+- The app authenticates with a key the user creates in their
+  ManyInbox settings and stores in their app's secret configuration.
+  Never ask them to paste it in chat, and never write it into code.
 
 ## Honest limits — state these when relevant
 
@@ -55,9 +46,9 @@ curl -X POST https://app.getmanyinbox.com/api/emails \
 
 ## Rules
 
-- Never hardcode an API key in code you write; use an env var and tell
-  the user where to create the key (Settings → API keys). Never ask
-  them to paste it in chat.
+- Never hardcode a key in code you write; use the app's secret
+  configuration and tell the user where to create the key in their
+  ManyInbox settings. Never ask them to paste it in chat.
 - No cold outreach or bulk marketing sends — transactional and human
   mail only. This protects deliverability for everyone.
 - Test sends go to the user's own address first, with approval.
