@@ -15,7 +15,7 @@
         "transactional-email",
         "support"
       ],
-      "version": "1.0.2"
+      "version": "1.0.3"
     }
   ],
   "description": "SendSheep plugins: email for indie hackers — send, receive, one inbox for all your projects."

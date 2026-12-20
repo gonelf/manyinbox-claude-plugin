@@ -1,8 +1,8 @@
 {
   "name": "manyinbox",
   "displayName": "SendSheep",
-  "version": "1.0.2",
-  "description": "Email for indie hackers: send app email, receive every project's mail in one inbox, reply locked to the right brand. Unlimited domains and emails for free, pay to scale not to start.",
+  "version": "1.0.3",
+  "description": "Email for indie hackers: send app email, receive every project's mail in one inbox, reply locked to the right brand. Unlimited domains and emails for free, pay to scale not to start. Free plans add a short 'Sent via' line to outgoing mail; paid plans can remove it.",
   "author": {
     "name": "Gonçalo Henriques"
   },
