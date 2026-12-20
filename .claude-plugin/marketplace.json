@@ -15,8 +15,8 @@
         "transactional-email",
         "support"
       ],
-      "version": "1.0.1"
+      "version": "1.0.2"
     }
   ],
-  "description": "ManyInbox plugins: email for indie hackers — send, receive, one inbox for all your projects."
+  "description": "SendSheep plugins: email for indie hackers — send, receive, one inbox for all your projects."
 }

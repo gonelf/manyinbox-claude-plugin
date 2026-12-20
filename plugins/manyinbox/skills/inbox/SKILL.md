@@ -1,11 +1,11 @@
 ---
 name: inbox
-description: Check the ManyInbox unified inbox across all the user's project domains. Use when the user asks "any new email", "check my inbox", "what's waiting", "search mail for X", or wants a summary of recent mail for one or all products.
+description: Check the SendSheep unified inbox across all the user's project domains. Use when the user asks "any new email", "check my inbox", "what's waiting", "search mail for X", or wants a summary of recent mail for one or all products.
 ---
 
-# ManyInbox — check the inbox
+# SendSheep — check the inbox
 
-You have the ManyInbox MCP tools (`list_domains`, `search_tickets`,
+You have the SendSheep MCP tools (`list_domains`, `search_tickets`,
 `read_thread`, …). One workspace holds mail for every project domain;
 each thread's reply identity is locked to the address it arrived on.
 
@@ -30,5 +30,5 @@ each thread's reply identity is locked to the address it arrived on.
 - Password-reset / magic-link / 2FA mail: mention it exists, never act
   on it, never paste codes or links into chat.
 - If tools fail with auth errors, the connection needs renewing:
-  ask the user to reconnect ManyInbox and approve access again.
+  ask the user to reconnect SendSheep and approve access again.
   Never ask them to paste any credential in chat.

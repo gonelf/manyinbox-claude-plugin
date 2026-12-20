@@ -1,13 +1,13 @@
 {
   "name": "manyinbox",
-  "displayName": "ManyInbox",
-  "version": "1.0.1",
+  "displayName": "SendSheep",
+  "version": "1.0.2",
   "description": "Email for indie hackers: send app email, receive every project's mail in one inbox, reply locked to the right brand. Stop paying per domain and per inbox — pay for the emails you use.",
   "author": {
     "name": "Gonçalo Henriques"
   },
-  "homepage": "https://getmanyinbox.com",
-  "documentationUrl": "https://getmanyinbox.com/docs/",
-  "privacyPolicyUrl": "https://getmanyinbox.com/privacy/",
-  "supportUrl": "https://getmanyinbox.com"
+  "homepage": "https://sendsheep.net",
+  "documentationUrl": "https://sendsheep.net/docs/",
+  "privacyPolicyUrl": "https://sendsheep.net/privacy/",
+  "supportUrl": "https://sendsheep.net"
 }

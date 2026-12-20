@@ -1,23 +1,24 @@
-# ManyInbox for Claude
+# SendSheep for Claude
 
 Email for indie hackers, inside Claude. Send app email, receive every
 project's mail in one inbox, and reply locked to the right brand.
 Claude can read, search, triage and draft; sending always needs your
 approval of the exact text.
 
-Stop paying per domain and per inbox. Pay for the emails you use:
-Free 3,000 a month, Indie $5 a month for 10,000, Builder $9 a month
-for 25,000, Scale $19 a month for 50,000. Paid plans include
-unlimited domains and inboxes.
+Unlimited domains and emails for free, pay to scale not to start.
+Every plan — Free included — has unlimited domains and inboxes; you
+only pay for email volume: Free 1,000 emails a month (100
+sends/day), Indie $5 a month for 10,000, Builder $9 for 25,000,
+Scale $19 for 50,000. Sending pauses at the cap — no overage bill.
 
 ## Connect
 
-Install ManyInbox from the Claude directory, then connect your
-ManyInbox workspace when Claude asks you to sign in and approve
-access. Access uses OAuth: no key to copy or paste, and you can
-revoke it from your ManyInbox account at any time.
+Install SendSheep (formerly ManyInbox) from the Claude directory,
+then connect your SendSheep workspace when Claude asks you to sign
+in and approve access. Access uses OAuth: no key to copy or paste,
+and you can revoke it from your SendSheep account at any time.
 
-No account yet? Sign up free on the ManyInbox website, add a domain,
+No account yet? Sign up free on the SendSheep website, add a domain,
 and forward mail in. Setup takes about ten minutes and your existing
 mail keeps working.
 
@@ -49,7 +50,7 @@ app".
 
 - Claude drafts; you approve the exact text before anything sends.
 - Password-reset, magic-link and two-factor mail is never acted on.
-- The plugin talks only to your own ManyInbox workspace, using the
+- The plugin talks only to your own SendSheep workspace, using the
   access you approve when you connect.
 - Mail is stored in the EU, never sold, and never used as training
   data. You can export everything and delete your account on request.

@@ -1,9 +1,9 @@
 ---
 name: reply
-description: Draft and, only after explicit approval of the exact text, send replies from ManyInbox with the reply identity locked to the right brand. Use when the user says "reply to X", "answer that email", "send the draft", or approves a drafted reply.
+description: Draft and, only after explicit approval of the exact text, send replies from SendSheep with the reply identity locked to the right brand. Use when the user says "reply to X", "answer that email", "send the draft", or approves a drafted reply.
 ---
 
-# ManyInbox — reply (approval-gated)
+# SendSheep — reply (approval-gated)
 
 Replies are locked server-side to the address the mail arrived on — you
 cannot send from the wrong product, and you must not try to work around
@@ -14,7 +14,7 @@ that.
 1. Find the thread (`search_tickets` → `read_thread`). Confirm sender,
    domain, and what they actually asked.
 2. Write the reply: short, direct, human, sender's language. Answer the
-   question first. No signature block needed — ManyInbox appends its own
+   question first. No signature block needed — SendSheep appends its own
    on free plans.
 3. Save it with `draft_reply` and show the user the **exact text**.
 4. Only when the user approves that exact text, call `send_reply` with

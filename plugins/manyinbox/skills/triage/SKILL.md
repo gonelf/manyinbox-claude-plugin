@@ -1,9 +1,9 @@
 ---
 name: triage
-description: Triage the ManyInbox waiting queue — categorise threads, draft replies for review, mark done what needs no reply. Use when the user says "triage my inbox", "clear the queue", "draft replies to everything waiting", or after a launch/outreach push.
+description: Triage the SendSheep waiting queue — categorise threads, draft replies for review, mark done what needs no reply. Use when the user says "triage my inbox", "clear the queue", "draft replies to everything waiting", or after a launch/outreach push.
 ---
 
-# ManyInbox — triage
+# SendSheep — triage
 
 Goal: leave the Waiting queue empty or explicitly decided, with drafts
 ready for human approval. Sending is never part of triage.
